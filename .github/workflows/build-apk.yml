@@ -1,13 +1,12 @@
-name: Build RSPmusic Debug APK
+name: Build RSPmusic APK
 
 on:
   push:
-    branches:
-      - main
+    branches: [ main ]
   workflow_dispatch:
 
 jobs:
-  build-apk:
+  build:
     name: Assemble Debug APK
     runs-on: ubuntu-latest
 
@@ -18,26 +17,19 @@ jobs:
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
-          distribution: temurin
           java-version: '17'
-
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+          distribution: 'temurin'
 
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
 
       - name: Build Debug APK
-        run: gradle assembleDebug
-
-      - name: Rename output APK to RSPmusic-debug.apk
-        run: |
-          mkdir -p dist
-          cp app/build/outputs/apk/debug/app-debug.apk dist/RSPmusic-debug.apk
+        run: gradle assembleDebug --stacktrace
 
       - name: Upload RSPmusic-debug.apk artifact
         uses: actions/upload-artifact@v4
         with:
           name: RSPmusic-debug
-          path: dist/RSPmusic-debug.apk
-          retention-days: 30
+          path: app/build/outputs/apk/debug/*.apk
