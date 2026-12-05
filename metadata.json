@@ -1,0 +1,6 @@
+{
+  "name": "RSPmusic",
+  "description": "YouTube video and audio-only streaming player with background playback, Audio FX equalizer, local playlists, and Neon Flex edge lighting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

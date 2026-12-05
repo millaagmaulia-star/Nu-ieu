@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">RSPmusic</string>
+    <string name="search_hint">Search YouTube music &amp; videos…</string>
+    <string name="neon_edge_label">Neon Flex</string>
+    <string name="mode_video">Video</string>
+    <string name="mode_audio_only">Audio Only</string>
+    <string name="tab_home">Home</string>
+    <string name="tab_library">Library &amp; FX</string>
+    <string name="tab_player">Now Playing</string>
+    <string name="empty_search_title">Ready to Stream</string>
+    <string name="empty_search_subtitle">Search any song, artist, or YouTube video to play in Video or quota-saving Audio Only mode.</string>
+    <string name="no_track_playing">No track selected</string>
+    <string name="save_preset">Save Preset</string>
+    <string name="create_playlist">New Playlist</string>
+</resources>
