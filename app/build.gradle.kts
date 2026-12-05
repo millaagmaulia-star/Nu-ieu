@@ -57,7 +57,7 @@ android {
 }
 
 dependencies {
-    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.0.4")
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs_nio:2.0.4")
 
     // Core Android & Lifecycle
     implementation("androidx.core:core-ktx:1.13.1")
